@@ -1,1 +1,9 @@
-# System-inventory
+git init
+git add .
+git commit -m "Crear sistema de inventario"
+git branch -M main
+git remote add origin https://github.com/TU-USUARIO/TU-REPOSITORIO.git
+git push -u origin main
+
+
+
